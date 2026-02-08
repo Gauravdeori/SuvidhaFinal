@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <!-- Viewport optimized for kiosk & touch -->
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+
+    <title>SUVIDHA – Smart Urban Digital Helpdesk Assistant</title>
+
+    <!-- SEO -->
+    <meta
+      name="description"
+      content="SUVIDHA is a citizen-centric digital helpdesk kiosk for accessing government utility services such as electricity, gas, water supply, and waste management."
+    />
+    <meta name="author" content="SUVIDHA Team" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Theme color -->
+    <meta name="theme-color" content="#1e3a5f" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="SUVIDHA – Digital Helpdesk" />
+    <meta
+      property="og:description"
+      content="Access essential government utility services from one unified digital platform."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/assets/suvidha-og.png" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/favicon.png" />
+
+    <!-- Kiosk mode styles -->
+    <style>
+      * {
+        -webkit-tap-highlight-color: transparent;
+      }
+
+      body {
+        margin: 0;
+        padding: 0;
+        background-color: #f5f7fa;
+
+        /* Disable selection & gestures */
+        user-select: none;
+        -webkit-user-select: none;
+        -webkit-touch-callout: none;
+
+        /* Prevent scroll bounce */
+        overscroll-behavior: none;
+
+        /* Improve kiosk touch UX */
+        touch-action: manipulation;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont,
+          "Segoe UI", Roboto, Ubuntu, "Helvetica Neue", Arial, sans-serif;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div id="root"></div>
+
+    <!-- React / Vite entry -->
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
